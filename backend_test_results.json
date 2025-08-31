@@ -1,0 +1,59 @@
+{
+  "summary": {
+    "passed": 7,
+    "total": 7,
+    "success_rate": "100.0%"
+  },
+  "results": [
+    {
+      "test": "API Health Check",
+      "status": "\u2705 PASS",
+      "message": "API is accessible and responding",
+      "details": null,
+      "timestamp": "2025-08-31T03:32:46.444974"
+    },
+    {
+      "test": "Songs API",
+      "status": "\u2705 PASS",
+      "message": "Retrieved 5 songs including sample data",
+      "details": "Found songs: Tum Hi Ho, Shape of You, Vaathi Coming, Ami Je Tomar, Blinding Lights",
+      "timestamp": "2025-08-31T03:32:46.455011"
+    },
+    {
+      "test": "User Registration",
+      "status": "\u2705 PASS",
+      "message": "User registered successfully",
+      "details": "User ID: f6a62a23-a985-4444-8a41-bca53d869da7",
+      "timestamp": "2025-08-31T03:32:46.714262"
+    },
+    {
+      "test": "User Login",
+      "status": "\u2705 PASS",
+      "message": "User login successful",
+      "details": "Token received, User: Arjun Sharma",
+      "timestamp": "2025-08-31T03:32:47.007106"
+    },
+    {
+      "test": "Playlist Management",
+      "status": "\u2705 PASS",
+      "message": "Playlist creation and retrieval successful",
+      "details": "Created playlist: My Favorite Hindi Songs, Total playlists: 1",
+      "timestamp": "2025-08-31T03:32:47.081954"
+    },
+    {
+      "test": "Recently Played",
+      "status": "\u2705 PASS",
+      "message": "Recently played tracking working",
+      "details": "Added and retrieved recently played songs. Count: 1",
+      "timestamp": "2025-08-31T03:32:47.141431"
+    },
+    {
+      "test": "User Preferences",
+      "status": "\u2705 PASS",
+      "message": "User preferences get and update successful",
+      "details": "Updated language to Hindi, equalizer to Bass Boost",
+      "timestamp": "2025-08-31T03:32:47.197551"
+    }
+  ],
+  "timestamp": "2025-08-31T03:32:47.197720"
+}
