@@ -180,6 +180,21 @@ backend:
         agent: "testing"
         comment: "✅ TESTED: Recently played tracking working perfectly. Successfully added songs to recently played, retrieval working with proper song details, authentication-protected endpoints functional"
 
+  - task: "User Preferences API"
+    implemented: true
+    working: true
+    file: "backend/server.py"
+    stuck_count: 0
+    priority: "medium"
+    needs_retesting: false
+    status_history:
+      - working: "implemented"
+        agent: "main"
+        comment: "Implemented user preferences with language, audio quality, equalizer settings"
+      - working: true
+        agent: "testing"
+        comment: "✅ TESTED: User preferences API working correctly. Successfully retrieved and updated preferences including language (Hindi), equalizer preset (Bass Boost), bass/treble levels. Authentication-protected endpoints functional"
+
 frontend:
   - task: "Material Design 3 UI Implementation"
     implemented: true
